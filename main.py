@@ -6,10 +6,10 @@ import requests
 import google.generativeai as genai
 import re
 
-genai.configure(api_key="AIzaSyB-zFjmEgD1V1oHgrw0kZYXi8GKr4ngTHU")
+genai.configure(api_key="your_api_key")
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
-news_api = "6285b7abcea048699de98e7cb174e3cf"
+news_api = "news_api_key"
 def speak(text):
     cleaned_text = re.sub(r"[*_|~`]", "", text)  
     engine.say(cleaned_text)
